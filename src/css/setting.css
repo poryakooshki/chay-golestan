@@ -1,0 +1,9 @@
+@import url(../css/header.css);
+
+@font-face {
+    font-family: "font";
+    src: url("../fonts/IRANSansXV-Regular.eot");
+    src: url("../fonts/IRANSansXV-Regular.woff2");
+    src: url("../fonts/IRANSansXV-Regular.woff");
+    src: url("../fonts/IRANSansXV-Regular.ttf");
+}

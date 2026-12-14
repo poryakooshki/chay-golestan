@@ -1,0 +1,129 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+/* start header */
+
+@media (min-width:300px) {
+
+    .header {
+        background-color: #282828;
+        width: 100%;
+        height: 7.1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+    }
+
+    .header-center {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .header-center-top {
+        width: 100%;
+        height: 65%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        top: 4%;
+    }
+
+    .header-center-top img {
+        width: 100%;
+        height: 3.7rem;
+    }
+
+    .header-center-bottom {
+        width: 100%;
+        height: 35%;
+        position: absolute;
+        bottom: 0;
+        display: flex;
+        justify-content: right;
+    }
+
+    .hamburger-menu {
+        width: 3rem;
+        height: 3rem;
+    }
+
+    .hamburger-menu img {
+        width: 72%;
+        height: 72%;
+        margin: 6% 0 0 12%;
+    }
+}
+
+
+/* 
+.header {
+    background-color: #282828;
+    width: 100%;
+    height: 6.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+}
+
+.header-center {
+    display: flex;
+    justify-content: right;
+    width: 100%;
+    padding: 0 8rem 0 0;
+}
+
+.header-center-left {
+    width: 47.9rem;
+    height: 5rem;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-center-left a {
+    display: flex;
+    color: #afb2b4;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 800;
+    font-family: 'font';
+}
+
+.header-center-left a:hover {
+    color: whitesmoke;
+}
+
+.line-1 {
+    width: 1px;
+    height: 40%;
+    background-color: #afb2b4;
+    opacity: 0.5;
+}
+
+.header-conter-left-menu-1 {
+    height: 20.1rem;
+    width: 12.5rem;
+    background-color: #2d2d2d;
+    position: absolute;
+    top: -1000%;
+    right: 500px;
+}
+
+.aaa:hover .header-conter-left-menu-1 {
+
+    top: 50px;
+    right: 500px;
+    position: absolute;
+} */
+
+/* end header */

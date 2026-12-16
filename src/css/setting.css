@@ -1,6 +1,13 @@
 @import url(../css/header.css);
-@import url(../css/main.css);
+@import url(../css/main-e.css);
 @import url(../css/footer.css);
+@import url(../css/main-p.css);
+@import 'animate.css';
+
+html {
+    scroll-behavior: smooth;
+}
+
 
 @font-face {
     font-family: "font";

@@ -8212,11 +8212,11 @@
     .back-top {
         position: fixed;
         width: 30px;
-        height: 3px;
+        height: 30px;
         background-color: #3a3b3b;
         text-align: center;
         bottom: 2%;
-        left: 6%;
+        left: 2%;
         z-index: 1002;
         opacity: 0.6;
         display: flex;
